@@ -1,0 +1,41 @@
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package com.nsoz.bot.move;
+
+import com.nsoz.model.Char;
+import lombok.Builder;
+
+/**
+ *
+ * @author Admin
+ */
+public class MoveWithinCustom extends MoveToTarget {
+
+    private int minX, maxX;
+    private int minY, maxY;
+
+    @Builder
+    public MoveWithinCustom(Char p, int minX, int minY, int maxX, int maxY) {
+        super(p);
+        this.minX = minX;
+        this.minY = minY;
+        this.maxX = maxX;
+        this.maxY = maxY;
+    }
+
+    @Override
+    public void move(Char owner) {
+        if (target == null) {
+            return;
+        }
+        Char targetChar = (Char) target;
+        if (targetChar.x < minX || targetChar.x > maxX || targetChar.y < minY || targetChar.y > maxY) {
+            return;
+        }
+        super.move(owner);
+    }
+
+}

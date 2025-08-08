@@ -1,0 +1,4 @@
+[2025-03-24 01:21:10] Người chơi :admin  Char.java Nạp Xu GT 100000
+[2025-03-24 01:21:10] Người chơi :admin  Char.java Nạp Xu GT 2 1299075995
+[2025-03-24 01:25:00] Người chơi :admin  Char.java Nạp Xu GT 1000000
+[2025-03-24 01:25:00] Người chơi :admin  Char.java Nạp Xu GT 2 1298075995
